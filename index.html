@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RandomQuotes</title>
+</head>
+<body>
+    <h1>Random Quote Generator</h1>
+    <div id="rand">Random quote</div>
+    <button id="generate">Generate Quote</button>
+
+    <script>
+        const quotes = [
+  // Original quotes
+  "Small steps still move you forward.",
+  "Consistency beats motivation every time.",
+  "Progress is quiet before it is loud.",
+  "Learning feels slow until it suddenly clicks.",
+  "You don’t need permission to improve.",
+  "Mistakes are proof that you’re trying.",
+  "Discipline is choosing future comfort over present ease.",
+  "Clarity comes from action, not overthinking.",
+  "Every expert was once confused.",
+  "Growth begins where comfort ends.",
+  "Your pace doesn’t matter as long as you keep going.",
+  "Effort compounds when repeated daily.",
+  "Focus on direction, not speed.",
+  "Confidence is built, not discovered.",
+  "You learn more by starting than by waiting.",
+
+  // School & life motivation
+  "Your future self is built by what you do today.",
+  "Studying now is a gift to yourself later.",
+  "Understanding takes time, and that’s okay.",
+  "Grades measure performance, not potential.",
+  "Showing up matters more than feeling ready.",
+  "Learning how to learn is the real skill.",
+  "Hard work today creates options tomorrow.",
+  "Struggling means you’re stretching your mind.",
+  "One focused hour beats five distracted ones.",
+  "School is training for problem-solving in life.",
+  "You’re allowed to learn at your own speed.",
+  "Effort matters even when results don’t show yet.",
+  "Asking questions is a sign of strength.",
+  "Your path doesn’t have to look like anyone else’s.",
+  "Knowledge is something no one can take from you."
+];
+
+        const randbtn = document.getElementById("generate");
+        const place = document.getElementById("rand");
+        let val = 0
+        randbtn.addEventListener("click", function(){
+            place.innerHTML=quotes[val]
+            val ++;
+            if (val === quotes.length){
+                val = 0
+            }
+        })
+    </script>
+    
+</body>
+</html>
